@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swamy – DevOps, DevSecOps &amp; Cybersecurity Portfolio</title>
+    <meta
+      name="description"
+      content="Explore Swamy's portfolio in DevOps, DevSecOps, AWS cloud infrastructure, and SOC threat detection. EC-Council CSA certified Computer Science graduate in Bengaluru."
+    />
+    <meta
+      name="keywords"
+      content="Swamy, DevOps Engineer Fresher, DevSecOps Engineer, Cybersecurity Engineer, SOC Analyst L1, EC-Council CSA, AWS Cloud Security, Bengaluru"
+    />
+    <meta name="author" content="Swamy" />
+    <meta name="theme-color" content="#050811" />
+
+    <!-- OpenGraph Social Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Swamy Portfolio" />
+    <meta property="og:title" content="Swamy – DevOps, DevSecOps &amp; Cybersecurity Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore Swamy's portfolio in DevOps, DevSecOps, AWS cloud infrastructure, and SOC threat detection. EC-Council CSA certified Computer Science graduate in Bengaluru."
+    />
+
+    <!-- Twitter / X Social Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Swamy – DevOps, DevSecOps &amp; Cybersecurity Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Explore Swamy's portfolio in DevOps, DevSecOps, AWS cloud infrastructure, and SOC threat detection. EC-Council CSA certified Computer Science graduate in Bengaluru."
+    />
+
+    <!-- Typography: Bricolage Grotesque (Display), Plus Jakarta Sans (Body), JetBrains Mono (Code/Telemetry) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Swamy",
+        "jobTitle": "Aspiring DevOps, DevSecOps & Cybersecurity Engineer",
+        "description": "Computer Science graduate specializing in Cybersecurity and EC-Council Certified SOC Analyst seeking entry-level opportunities in DevOps, DevSecOps, Cybersecurity, and Security Operations.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bengaluru",
+          "addressRegion": "Karnataka",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Garden City University, Bengaluru"
+        },
+        "sameAs": ["https://github.com/Swamy717"],
+        "knowsAbout": [
+          "DevOps",
+          "DevSecOps",
+          "Cybersecurity",
+          "Security Operations Center (SOC)",
+          "Amazon Web Services (AWS)",
+          "Docker",
+          "Terraform",
+          "SIEM",
+          "Splunk",
+          "ELK Stack",
+          "Python",
+          "Linux"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash on initial load -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('swamy-portfolio-theme');
+          if (stored === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#050811] dark:text-slate-100 antialiased selection:bg-cyan-500/25 selection:text-cyan-900 dark:selection:text-cyan-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
