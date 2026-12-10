@@ -1,20 +1,131 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 
-# Run and deploy your AI Studio app
+# Swamy | DevOps, DevSecOps & Cybersecurity Portfolio
 
-This contains everything you need to run your app locally.
+Welcome to my personal portfolio website, showcasing my technical skills,
+projects, certifications and professional interests.
 
-View your app in AI Studio: https://ai.studio/apps/b5bc6d45-8364-4ce8-9589-00e267b2290f
+## About Me
+
+I am a B.Tech Computer Science graduate specializing in Cybersecurity
+and an EC-Council Certified SOC Analyst (CSA).
+
+I am passionate about DevOps, DevSecOps, Cloud Security, Security
+Operations and infrastructure automation.
+
+Currently seeking entry-level opportunities in DevOps, DevSecOps
+and Cybersecurity.
+
+## Live Portfolio
+
+[Visit My Portfolio](https://swamy717.github.io/swamy-devsecops-portfolio/)
+
+## Technical Skills
+
+### DevOps
+- Git and GitHub
+- Docker
+- Linux
+- CI/CD Fundamentals
+- Terraform Fundamentals
+- Infrastructure Automation
+
+### Cybersecurity
+- Security Operations Center (SOC)
+- SIEM - Splunk, ELK Stack and IBM QRadar
+- Threat Detection and Monitoring
+- Log Analysis
+- Incident Response Fundamentals
+- Network Security
+
+### Cloud Computing
+- Amazon Web Services (AWS)
+- EC2, S3, IAM, VPC and CloudWatch
+- Cloud Security Fundamentals
+
+## Portfolio Technologies
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Motion
+- Lucide React
+- Node.js
+- GitHub Pages
+
+## Features
+
+- Modern and responsive user interface
+- Professional dark-mode design
+- Interactive animations
+- Technical skills showcase
+- Projects and certifications
+- Career profile and contact information
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+### Prerequisites
 
+- Node.js
+- npm
+- Git
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Clone the Repository
+
+```bash
+git clone https://github.com/Swamy717/swamy-devsecops-portfolio.git
+cd swamy-devsecops-portfolio
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Start Development Server
+
+```bash
+npm run dev
+```
+
+### Production Build
+
+```bash
+npm run build
+```
+
+### Security Audit
+
+```bash
+npm audit
+```
+
+### Deploy to GitHub Pages
+
+```bash
+npm run deploy
+```
+
+## Deployment Workflow
+
+Source Code → Git → GitHub → Vite Build → GitHub Pages
+
+## Security Practices
+
+- Dependency vulnerability scanning
+- Secure environment variable management
+- Git version control
+- Regular dependency updates
+- Avoiding exposure of sensitive credentials
+
+## Connect With Me
+
+- GitHub: [Swamy717](https://github.com/Swamy717)
+- Portfolio: [Visit Website](https://swamy717.github.io/swamy-devsecops-portfolio/)
+
+---
+
+Developed by Swamy
+
+Aspiring DevOps | DevSecOps | Cybersecurity Engineer
