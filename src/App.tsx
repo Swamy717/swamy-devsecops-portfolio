@@ -1,3 +1,4 @@
+
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -36,11 +37,13 @@ export default function App() {
 
   useEffect(() => {
     const root = document.documentElement;
+
     if (theme === 'dark') {
       root.classList.add('dark');
     } else {
       root.classList.remove('dark');
     }
+
     try {
       window.localStorage.setItem('swamy-portfolio-theme', theme);
     } catch {
@@ -58,7 +61,9 @@ export default function App() {
         ? `Hiring Inquiry — ${role}`
         : 'Hiring Inquiry — Entry-Level DevOps / DevSecOps / Cybersecurity Role'
     );
+
     const contactEl = document.getElementById('contact');
+
     if (contactEl) {
       contactEl.scrollIntoView({ behavior: 'smooth' });
     }
@@ -71,9 +76,13 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <div className="relative min-h-screen bg-slate-50 text-slate-900 transition-colors duration-300 dark:bg-[#050811] dark:text-slate-100">
-        {!loaderDone && <LoadingScreen onComplete={handleLoaderComplete} />}
 
-        {/* Animated Cybersecurity & DevOps Interactive VFX Background */}
+        {/* Loading Screen */}
+        {!loaderDone && (
+          <LoadingScreen onComplete={handleLoaderComplete} />
+        )}
+
+        {/* Animated Cybersecurity & DevOps Background */}
         <CyberVfxCanvas theme={theme} />
 
         {/* Accessible Skip Link */}
@@ -84,7 +93,7 @@ export default function App() {
           Skip to main content
         </a>
 
-        {/* Sticky Navigation Bar */}
+        {/* Navigation Bar */}
         <Navbar
           theme={theme}
           onToggleTheme={handleToggleTheme}
@@ -93,28 +102,97 @@ export default function App() {
 
         {/* Primary Content */}
         <main id="main-content" className="relative z-10">
+
+          {/* Homepage Promotional Banner */}
+          <section
+            aria-label="Career opportunities"
+            className="mx-auto max-w-7xl px-4 pt-24 sm:px-6 lg:px-8"
+          >
+            <div className="flex flex-col items-center justify-between gap-5 rounded-xl border border-cyan-500/30 bg-gradient-to-r from-slate-900 via-cyan-950 to-slate-900 px-6 py-5 text-white shadow-lg sm:flex-row">
+
+              {/* Banner Content */}
+              <div className="min-w-0 text-center sm:text-left">
+
+                {/* Open to Work Status */}
+                <div className="mb-2 flex items-center justify-center gap-2 sm:justify-start">
+                  <span
+                    aria-hidden="true"
+                    className="h-3 w-3 shrink-0 rounded-full bg-green-400"
+                  />
+
+                  <span className="text-sm font-semibold tracking-wider text-green-400">
+                    OPEN TO WORK
+                  </span>
+                </div>
+
+                {/* Banner Heading */}
+                <h2 className="text-lg font-bold sm:text-xl">
+                  Available for Entry-Level Opportunities
+                </h2>
+
+                {/* Career Roles */}
+                <p className="mt-2 text-sm leading-relaxed text-slate-300 sm:text-base">
+                  DevOps | DevSecOps | Cybersecurity | Cloud Security
+                </p>
+
+              </div>
+
+              {/* Hire Me Button */}
+              <button
+                type="button"
+                onClick={() => handleHireMeClick()}
+                className="w-full shrink-0 rounded-lg bg-cyan-400 px-6 py-3 font-semibold text-slate-950 transition-colors hover:bg-cyan-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400 sm:w-auto"
+              >
+                Hire Me
+              </button>
+
+            </div>
+          </section>
+
+          {/* Hero Section */}
           <HeroSection
             onOpenResume={() => setResumeOpen(true)}
             onHireMeClick={() => handleHireMeClick()}
           />
+
+          {/* About Section */}
           <AboutSection />
+
+          {/* Skills Section */}
           <SkillsSection />
+
+          {/* Projects Section */}
           <ProjectsSection />
+
+          {/* Certifications Section */}
           <CredentialsSection />
+
+          {/* Career Opportunities */}
           <OpportunitiesSection
             onHireMeClick={handleHireMeClick}
             onOpenResume={() => setResumeOpen(true)}
           />
+
+          {/* Contact Section */}
           <ContactSection
             prefilledSubject={prefilledSubject}
             onOpenResume={() => setResumeOpen(true)}
           />
+
         </main>
 
+        {/* Footer */}
         <Footer />
+
+        {/* Back to Top */}
         <BackToTop />
 
-        <ResumeModal open={resumeOpen} onClose={() => setResumeOpen(false)} />
+        {/* Resume Modal */}
+        <ResumeModal
+          open={resumeOpen}
+          onClose={() => setResumeOpen(false)}
+        />
+
       </div>
     </MotionConfig>
   );
