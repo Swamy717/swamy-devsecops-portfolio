@@ -1,3 +1,4 @@
+
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -71,6 +72,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <div className="relative min-h-screen bg-slate-50 text-slate-900 transition-colors duration-300 dark:bg-[#050811] dark:text-slate-100">
+
         {!loaderDone && <LoadingScreen onComplete={handleLoaderComplete} />}
 
         {/* Animated Cybersecurity & DevOps Interactive VFX Background */}
@@ -93,28 +95,77 @@ export default function App() {
 
         {/* Primary Content */}
         <main id="main-content" className="relative z-10">
+
+          {/* Homepage Promotional Banner */}
+          <section
+            aria-label="Career opportunities"
+            className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 lg:px-8"
+          >
+            <div className="flex flex-col items-center justify-between gap-4 rounded-xl border border-cyan-500/30 bg-gradient-to-r from-slate-900 via-cyan-950 to-slate-900 px-6 py-5 text-white shadow-lg sm:flex-row">
+
+              <div className="text-center sm:text-left">
+
+                <div className="mb-2 flex items-center justify-center gap-2 sm:justify-start">
+                  <span
+                    aria-hidden="true"
+                    className="h-3 w-3 rounded-full bg-green-400"
+                  />
+                  <span className="text-sm font-semibold tracking-wider text-green-400">
+                    OPEN TO WORK
+                  </span>
+                </div>
+
+                <h2 className="text-lg font-bold sm:text-xl">
+                  Available for Entry-Level Opportunities
+                </h2>
+
+                <p className="mt-1 text-sm text-slate-300">
+                  DevOps | DevSecOps | Cybersecurity | Cloud Security
+                </p>
+
+              </div>
+
+              <button
+                type="button"
+                onClick={() => handleHireMeClick()}
+                className="rounded-lg bg-cyan-400 px-6 py-3 font-semibold text-slate-950 transition-colors hover:bg-cyan-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-400"
+              >
+                Hire Me
+              </button>
+
+            </div>
+          </section>
+
           <HeroSection
             onOpenResume={() => setResumeOpen(true)}
             onHireMeClick={() => handleHireMeClick()}
           />
+
           <AboutSection />
           <SkillsSection />
           <ProjectsSection />
           <CredentialsSection />
+
           <OpportunitiesSection
             onHireMeClick={handleHireMeClick}
             onOpenResume={() => setResumeOpen(true)}
           />
+
           <ContactSection
             prefilledSubject={prefilledSubject}
             onOpenResume={() => setResumeOpen(true)}
           />
+
         </main>
 
         <Footer />
         <BackToTop />
 
-        <ResumeModal open={resumeOpen} onClose={() => setResumeOpen(false)} />
+        <ResumeModal
+          open={resumeOpen}
+          onClose={() => setResumeOpen(false)}
+        />
+
       </div>
     </MotionConfig>
   );
